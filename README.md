@@ -143,3 +143,7 @@ de cada arquivo.
 | `laudo_perfil_e2e.py` | resumo profissional e comparação em tela cheia |
 | `servidor_local_test.py` | o `servidor.js` sozinho, com um `claude` falso: rotas, prompt pelo stdin e erros |
 | `modo_local_e2e.py` | o servidor e a página inteira no Chromium, também com um `claude` falso |
+
+## Licença
+
+[MIT](LICENSE).
