@@ -1,0 +1,7 @@
+node_modules/
+*.png
+*.pdf
+*.docx
+__pycache__/
+feedback2.txt
+tests/node_modules

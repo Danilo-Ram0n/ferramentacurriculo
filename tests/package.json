@@ -1,0 +1,11 @@
+{
+  "name": "ferramentacurriculo-tests",
+  "private": true,
+  "description": "Bibliotecas que os testes interceptam por rota, nas versões exatas que a página carrega do jsDelivr. Rode `npm i` aqui antes dos testes.",
+  "dependencies": {
+    "jszip": "3.10.1",
+    "mammoth": "1.6.0",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "3.11.174"
+  }
+}

@@ -1,0 +1,16 @@
+Perfil de exemplo (fictício)
+Desenvolvedor Java | Spring Boot | Microsserviços
+linkedin.com/in/exemplo
+
+Resumo
+Desenvolvedor backend com foco em Java e Spring Boot. Trabalho com microsserviços, mensageria com RabbitMQ e bancos SQL e NoSQL.
+
+Experiência
+Empresa A — Full-Stack Developer — mai 2024 até o momento
+Modernização de sistemas legados (Java 8 para 17). APIs REST com Spring Boot e Node.js. Deploy em Azure (AKS) com Docker e Kubernetes. Monitoramento com Grafana.
+
+Consultoria B — Desenvolvedor — 2023
+Migração do Angular 8 para o 20 e do Java 11 para o 17.
+
+Principais competências
+Java, Spring Boot, Azure, Kubernetes, Grafana, RabbitMQ
